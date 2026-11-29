@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-28T14:50:06Z",
+ "generated": "2026-11-29T14:50:00Z",
  "sources": {
   "GitHub releases": 20,
   "Federal Register": 2,
   "News RSS": 29,
-  "Hacker News": 13,
-  "arXiv": 83
+  "Hacker News": 17,
+  "arXiv": 82
  },
  "weekly": {
   "Policy": [
@@ -53,26 +53,26 @@
    0
   ],
   "Research": [
-   5,
-   6,
-   10,
-   4,
-   6,
+   3,
+   7,
    8,
-   13,
-   21,
-   13
+   7,
+   5,
+   9,
+   11,
+   20,
+   15
   ],
   "Market": [
    9,
-   11,
-   16,
-   16,
+   12,
+   14,
+   15,
    1,
    6,
    5,
    1,
-   3
+   2
   ]
  },
  "baseline": {
@@ -80,20 +80,20 @@
   "Release": 2.62,
   "Funding": 3.0,
   "Launch": 2.62,
-  "Research": 10.12,
-  "Market": 15.25
+  "Research": 10.25,
+  "Market": 14.46
  },
  "now_comparable": {
   "Policy": 1,
   "Release": 1,
   "Funding": 1,
   "Launch": 0,
-  "Research": 5,
+  "Research": 3,
   "Market": 9
  },
  "coverage_weeks": {
-  "The Robot Report": 4,
   "Hacker News": 9,
+  "The Robot Report": 4,
   "arXiv": 9,
   "GitHub": 9,
   "Federal Register": 9,
@@ -123,6 +123,18 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "3ba4c445ebfa",
+   "source": "Hacker News",
+   "outlet": "pages.ethanmdavidson.com",
+   "title": "Physics Breakthrough Simulator",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "date": "2026-11-28T14:52:45Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news",
+   "points": 184
+  },
   {
    "id": "a350a6fd9ec6",
    "source": "News",
