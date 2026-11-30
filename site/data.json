@@ -1,39 +1,39 @@
 {
- "generated": "2026-11-29T14:50:00Z",
+ "generated": "2026-11-30T17:56:41Z",
  "sources": {
   "GitHub releases": 20,
   "Federal Register": 2,
   "News RSS": 29,
-  "Hacker News": 17,
+  "Hacker News": 11,
   "arXiv": 82
  },
  "weekly": {
   "Policy": [
-   1,
-   1,
-   1,
-   2,
    0,
+   2,
+   1,
+   1,
+   1,
    0,
    0,
    0,
    0
   ],
   "Release": [
-   1,
-   1,
-   4,
+   0,
    2,
+   3,
+   3,
    0,
    4,
-   6,
+   5,
    3,
-   1
+   2
   ],
   "Funding": [
    1,
-   5,
-   0,
+   4,
+   1,
    5,
    0,
    1,
@@ -55,41 +55,41 @@
   "Research": [
    3,
    7,
-   8,
-   7,
-   5,
    9,
-   11,
-   20,
-   15
-  ],
-  "Market": [
-   9,
-   12,
-   14,
-   15,
-   1,
    6,
    5,
+   7,
+   11,
+   18,
+   19
+  ],
+  "Market": [
+   7,
+   14,
+   13,
+   15,
    1,
-   2
+   4,
+   7,
+   1,
+   0
   ]
  },
  "baseline": {
-  "Policy": 0.92,
-  "Release": 2.62,
+  "Policy": 1.04,
+  "Release": 2.75,
   "Funding": 3.0,
   "Launch": 2.62,
   "Research": 10.25,
-  "Market": 14.46
+  "Market": 14.54
  },
  "now_comparable": {
-  "Policy": 1,
-  "Release": 1,
+  "Policy": 0,
+  "Release": 0,
   "Funding": 1,
   "Launch": 0,
   "Research": 3,
-  "Market": 9
+  "Market": 7
  },
  "coverage_weeks": {
   "Hacker News": 9,
@@ -133,7 +133,7 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news",
-   "points": 184
+   "points": 188
   },
   {
    "id": "a350a6fd9ec6",
@@ -145,6 +145,17 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "870ae660b1b6",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "RoboField: Unstructured Scene Generation and Task-Adaptive Simulation",
+   "url": "http://arxiv.org/abs/2611.36161v1",
+   "date": "2026-11-26T14:29:54Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"scene generation\"",
+   "kind": "research"
   },
   {
    "id": "70b4bd8bd25c",
