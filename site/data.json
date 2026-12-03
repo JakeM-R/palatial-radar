@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-02T00:50:04Z",
+ "generated": "2026-12-03T05:59:58Z",
  "sources": {
-  "GitHub releases": 21,
+  "GitHub releases": 20,
   "Federal Register": 2,
   "News RSS": 30,
-  "Hacker News": 15,
-  "arXiv": 0
+  "Hacker News": 9,
+  "arXiv": 90
  },
  "weekly": {
   "Policy": [
    1,
    1,
-   2,
-   0,
+   1,
+   1,
    3,
    0,
    0,
@@ -22,18 +22,18 @@
   "Release": [
    1,
    1,
-   3,
-   4,
-   0,
+   1,
+   5,
+   1,
+   2,
    3,
    5,
-   3,
    3
   ],
   "Funding": [
    0,
-   4,
-   2,
+   1,
+   5,
    3,
    3,
    0,
@@ -45,58 +45,58 @@
    1,
    1,
    2,
-   5,
    4,
+   3,
    1,
    0,
    0,
    0
   ],
   "Research": [
-   2,
+   14,
    8,
-   9,
-   6,
+   7,
+   8,
    4,
-   5,
-   12,
-   15,
-   20
+   6,
+   9,
+   13,
+   24
   ],
   "Market": [
-   11,
    12,
-   13,
-   16,
+   10,
    14,
+   17,
+   13,
+   0,
+   8,
    1,
-   7,
-   2,
-   0
+   1
   ]
  },
  "baseline": {
   "Policy": 1.12,
-  "Release": 2.75,
+  "Release": 2.62,
   "Funding": 2.92,
-  "Launch": 2.88,
+  "Launch": 2.38,
   "Research": 9.88,
-  "Market": 14.29
+  "Market": 14.04
  },
  "now_comparable": {
   "Policy": 1,
   "Release": 1,
   "Funding": 0,
   "Launch": 1,
-  "Research": 2,
-  "Market": 11
+  "Research": 14,
+  "Market": 12
  },
  "coverage_weeks": {
-  "TechCrunch Robotics": 7,
   "The Robot Report": 5,
+  "arXiv": 9,
+  "TechCrunch Robotics": 7,
   "GitHub": 9,
   "Hacker News": 9,
-  "arXiv": 9,
   "Federal Register": 9
  },
  "deep_sources": [
@@ -123,6 +123,72 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "95d1a8ba2f5e",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+   "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+   "date": "2026-12-02T22:37:42Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "021ea1c2728c",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "Enchanted Tools enters liquidation, seeks buyer",
+   "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+   "date": "2026-12-02T17:34:07Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "a3c5f8b6adad",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "RealSense left one big company. Why is it joining another?",
+   "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+   "date": "2026-12-02T13:00:33Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "c34a01b5d83d",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
+   "url": "http://arxiv.org/abs/2612.03747v1",
+   "date": "2026-12-02T12:36:19Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
+   "id": "5cb0a18e443c",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Real-to-Sim-to-Real Apple Picking: Targeted Domain Randomization via System Identification",
+   "url": "http://arxiv.org/abs/2612.03552v1",
+   "date": "2026-12-02T10:09:00Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
+   "id": "4a3b4bf8695d",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects",
+   "url": "http://arxiv.org/abs/2612.02921v1",
+   "date": "2026-12-02T00:20:52Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"articulated object\"",
+   "kind": "research"
+  },
   {
    "id": "086ac6cd27a8",
    "source": "News",
@@ -169,6 +235,28 @@
    "flag": null
   },
   {
+   "id": "e9ce87997a2d",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Joint SAGIN Resource Allocation and Multi-Agent Path Finding for Digital-Twin-Supported Remote Robotic Applications",
+   "url": "http://arxiv.org/abs/2612.01788v1",
+   "date": "2026-12-01T13:28:49Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"title term\"",
+   "kind": "research"
+  },
+  {
+   "id": "3ce6f1b37c9f",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning",
+   "url": "http://arxiv.org/abs/2612.01738v1",
+   "date": "2026-12-01T13:02:49Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
    "id": "3d101f12225c",
    "source": "News",
    "outlet": "The Robot Report",
@@ -178,6 +266,28 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "347e2c17db56",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image",
+   "url": "http://arxiv.org/abs/2612.00969v1",
+   "date": "2026-12-01T04:58:35Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"scene generation\"",
+   "kind": "research"
+  },
+  {
+   "id": "e87b9e491b5b",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "From Sim to Real and Back: A Physics Simulator for FIRST Tech Challenge",
+   "url": "http://arxiv.org/abs/2612.00691v1",
+   "date": "2026-12-01T01:33:41Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"title term\"",
+   "kind": "research"
   },
   {
    "id": "b0cea2792c89",
@@ -202,6 +312,17 @@
    "kind": "news"
   },
   {
+   "id": "95fb27861bab",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+   "url": "http://arxiv.org/abs/2611.41803v1",
+   "date": "2026-11-30T18:22:49Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"articulated object\"",
+   "kind": "research"
+  },
+  {
    "id": "4579b25c7913",
    "source": "News",
    "outlet": "The Robot Report",
@@ -222,6 +343,61 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "71c8f0394966",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction",
+   "url": "http://arxiv.org/abs/2611.41593v1",
+   "date": "2026-11-30T16:43:58Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"articulated object\"",
+   "kind": "research"
+  },
+  {
+   "id": "2726d14088ba",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning",
+   "url": "http://arxiv.org/abs/2611.41502v1",
+   "date": "2026-11-30T16:07:31Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
+   "id": "4052077acb6f",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation",
+   "url": "http://arxiv.org/abs/2611.41005v1",
+   "date": "2026-11-30T12:09:52Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"digital twin\"",
+   "kind": "research"
+  },
+  {
+   "id": "cefb4ccbb036",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "ViSiR-Parkour: Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour",
+   "url": "http://arxiv.org/abs/2611.39105v2",
+   "date": "2026-11-28T21:16:25Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
+   "id": "75f939eeb93c",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "BioAgent-World: Interactive Digital Twins for Scalable Robot Skill Learning",
+   "url": "http://arxiv.org/abs/2611.38930v1",
+   "date": "2026-11-28T15:56:16Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"digital twin\"",
+   "kind": "research"
   },
   {
    "id": "3ba4c445ebfa",
