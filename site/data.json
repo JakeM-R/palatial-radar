@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-04T06:41:05Z",
+ "generated": "2026-12-05T14:58:23Z",
  "sources": {
   "GitHub releases": 20,
   "Federal Register": 2,
   "News RSS": 30,
-  "Hacker News": 11,
-  "arXiv": 85
+  "Hacker News": 9,
+  "arXiv": 84
  },
  "weekly": {
   "Policy": [
@@ -23,8 +23,8 @@
    1,
    1,
    1,
-   5,
-   1,
+   4,
+   2,
    0,
    4,
    6,
@@ -34,8 +34,8 @@
    0,
    1,
    5,
-   2,
-   4,
+   0,
+   5,
    0,
    1,
    0,
@@ -43,10 +43,10 @@
   ],
   "Launch": [
    2,
-   1,
    0,
+   1,
    5,
-   3,
+   2,
    1,
    1,
    0,
@@ -54,34 +54,34 @@
   ],
   "Research": [
    14,
-   9,
    6,
-   8,
+   6,
+   10,
    4,
    6,
    8,
-   12,
-   22
+   13,
+   21
   ],
   "Market": [
    12,
-   9,
-   15,
-   14,
+   10,
+   11,
    16,
-   0,
-   8,
+   16,
    1,
+   6,
+   5,
    1
   ]
  },
  "baseline": {
   "Policy": 0.88,
   "Release": 2.62,
-  "Funding": 2.92,
-  "Launch": 2.38,
-  "Research": 9.38,
-  "Market": 13.92
+  "Funding": 2.57,
+  "Launch": 2.05,
+  "Research": 9.25,
+  "Market": 13.91
  },
  "now_comparable": {
   "Policy": 1,
@@ -94,7 +94,7 @@
  "coverage_weeks": {
   "The Robot Report": 5,
   "arXiv": 9,
-  "TechCrunch Robotics": 7,
+  "TechCrunch Robotics": 8,
   "GitHub": 9,
   "Hacker News": 9,
   "Federal Register": 9
@@ -123,6 +123,28 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "d73757edfd03",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "Put the right intelligence in the right place",
+   "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+   "date": "2026-12-04T23:33:53Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "74fb1a549de0",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "Inbolt 3D vision runs on Universal Robots\u2019 Gen 7 controller",
+   "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+   "date": "2026-12-04T19:25:21Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
   {
    "id": "31990290bf16",
    "source": "News",
