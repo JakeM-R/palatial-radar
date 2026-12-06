@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-05T14:58:23Z",
+ "generated": "2026-12-06T14:57:34Z",
  "sources": {
   "GitHub releases": 20,
   "Federal Register": 2,
   "News RSS": 30,
-  "Hacker News": 9,
-  "arXiv": 84
+  "Hacker News": 12,
+  "arXiv": 81
  },
  "weekly": {
   "Policy": [
@@ -53,22 +53,22 @@
    0
   ],
   "Research": [
-   14,
+   12,
    6,
-   6,
-   10,
-   4,
-   6,
+   7,
    8,
-   13,
-   21
+   7,
+   5,
+   9,
+   11,
+   20
   ],
   "Market": [
+   13,
+   9,
    12,
-   10,
-   11,
-   16,
-   16,
+   14,
+   15,
    1,
    6,
    5,
@@ -80,16 +80,16 @@
   "Release": 2.62,
   "Funding": 2.57,
   "Launch": 2.05,
-  "Research": 9.25,
-  "Market": 13.91
+  "Research": 9.12,
+  "Market": 13.16
  },
  "now_comparable": {
   "Policy": 1,
   "Release": 1,
   "Funding": 0,
   "Launch": 2,
-  "Research": 14,
-  "Market": 12
+  "Research": 12,
+  "Market": 13
  },
  "coverage_weeks": {
   "The Robot Report": 5,
@@ -123,6 +123,17 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "6e0fd3be32c2",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "How to choose the right perception for mobile robots",
+   "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+   "date": "2026-12-05T16:01:05Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
   {
    "id": "d73757edfd03",
    "source": "News",
