@@ -1,40 +1,40 @@
 {
- "generated": "2026-12-06T14:57:34Z",
+ "generated": "2026-12-07T18:00:51Z",
  "sources": {
-  "GitHub releases": 20,
+  "GitHub releases": 19,
   "Federal Register": 2,
   "News RSS": 30,
   "Hacker News": 12,
-  "arXiv": 81
+  "arXiv": 77
  },
  "weekly": {
   "Policy": [
    1,
-   1,
-   1,
-   1,
-   2,
    0,
+   2,
+   1,
+   1,
+   1,
    0,
    0,
    0
   ],
   "Release": [
    1,
-   1,
-   1,
-   4,
+   0,
    2,
+   3,
+   3,
    0,
    4,
-   6,
+   5,
    3
   ],
   "Funding": [
    0,
    1,
-   5,
-   0,
+   4,
+   1,
    5,
    0,
    1,
@@ -53,50 +53,50 @@
    0
   ],
   "Research": [
-   12,
-   6,
-   7,
+   10,
    8,
    7,
-   5,
    9,
-   11,
-   20
+   6,
+   5,
+   7,
+   10,
+   19
   ],
   "Market": [
    13,
-   9,
-   12,
+   8,
    14,
-   15,
+   13,
+   14,
    1,
-   6,
-   5,
+   3,
+   8,
    1
   ]
  },
  "baseline": {
   "Policy": 0.88,
-  "Release": 2.62,
+  "Release": 2.5,
   "Funding": 2.57,
   "Launch": 2.05,
-  "Research": 9.12,
-  "Market": 13.16
+  "Research": 8.88,
+  "Market": 12.91
  },
  "now_comparable": {
   "Policy": 1,
   "Release": 1,
   "Funding": 0,
   "Launch": 2,
-  "Research": 12,
+  "Research": 10,
   "Market": 13
  },
  "coverage_weeks": {
+  "Hacker News": 9,
   "The Robot Report": 5,
   "arXiv": 9,
   "TechCrunch Robotics": 8,
   "GitHub": 9,
-  "Hacker News": 9,
   "Federal Register": 9
  },
  "deep_sources": [
@@ -123,6 +123,18 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "35a245119986",
+   "source": "Hacker News",
+   "outlet": "japannews.yomiuri.co.jp",
+   "title": "Robotic dog designed to scare off bears",
+   "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+   "date": "2026-12-06T18:38:33Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news",
+   "points": 56
+  },
   {
    "id": "6e0fd3be32c2",
    "source": "News",
@@ -155,6 +167,17 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "4114d0ca7e80",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model",
+   "url": "http://arxiv.org/abs/2612.07016v1",
+   "date": "2026-12-04T07:45:31Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
   },
   {
    "id": "31990290bf16",
