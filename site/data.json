@@ -1,100 +1,100 @@
 {
- "generated": "2026-12-07T18:00:51Z",
+ "generated": "2026-12-08T17:29:47Z",
  "sources": {
-  "GitHub releases": 19,
+  "GitHub releases": 18,
   "Federal Register": 2,
   "News RSS": 30,
-  "Hacker News": 12,
-  "arXiv": 77
+  "Hacker News": 15,
+  "arXiv": 76
  },
  "weekly": {
   "Policy": [
-   1,
    0,
+   1,
+   1,
    2,
-   1,
-   1,
-   1,
+   0,
+   3,
    0,
    0,
    0
   ],
   "Release": [
+   0,
+   1,
+   1,
+   3,
+   4,
+   0,
+   3,
+   6,
+   2
+  ],
+  "Funding": [
    1,
    0,
+   4,
    2,
    3,
    3,
    0,
-   4,
-   5,
-   3
-  ],
-  "Funding": [
-   0,
    1,
-   4,
-   1,
-   5,
-   0,
-   1,
-   0,
    0
   ],
   "Launch": [
    2,
    0,
    1,
-   5,
-   2,
-   1,
+   3,
+   4,
+   4,
    1,
    0,
    0
   ],
   "Research": [
-   10,
-   8,
    7,
+   13,
+   8,
    9,
    6,
-   5,
+   4,
    7,
-   10,
-   19
+   11,
+   15
   ],
   "Market": [
+   10,
+   11,
    13,
-   8,
-   14,
+   11,
+   17,
    13,
-   14,
-   1,
-   3,
+   2,
    8,
-   1
+   2
   ]
  },
  "baseline": {
-  "Policy": 0.88,
+  "Policy": 1.18,
   "Release": 2.5,
-  "Funding": 2.57,
-  "Launch": 2.05,
-  "Research": 8.88,
-  "Market": 12.91
+  "Funding": 2.37,
+  "Launch": 2.35,
+  "Research": 9.12,
+  "Market": 13.91
  },
  "now_comparable": {
-  "Policy": 1,
-  "Release": 1,
-  "Funding": 0,
+  "Policy": 0,
+  "Release": 0,
+  "Funding": 1,
   "Launch": 2,
-  "Research": 10,
-  "Market": 13
+  "Research": 7,
+  "Market": 10
  },
  "coverage_weeks": {
-  "Hacker News": 9,
-  "The Robot Report": 5,
+  "The Robot Report": 6,
   "arXiv": 9,
+  "Hacker News": 9,
   "TechCrunch Robotics": 8,
   "GitHub": 9,
   "Federal Register": 9
@@ -124,6 +124,39 @@
  ],
  "items": [
   {
+   "id": "bbf824fd256b",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "AMD acquires robotics simulation developer Robotec.ai",
+   "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+   "date": "2026-12-07T22:08:42Z",
+   "category": "Funding",
+   "rule": "funding / deal terms: \"acquires\"",
+   "kind": "news"
+  },
+  {
+   "id": "4dc5c2d5dd6a",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "Inside Motional\u2019s road to driverless robotaxis with Uber",
+   "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+   "date": "2026-12-07T18:53:47Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "57fbdc24a6f4",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis",
+   "url": "http://arxiv.org/abs/2612.10060v1",
+   "date": "2026-12-06T22:23:11Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
    "id": "35a245119986",
    "source": "Hacker News",
    "outlet": "japannews.yomiuri.co.jp",
@@ -133,7 +166,18 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news",
-   "points": 56
+   "points": 59
+  },
+  {
+   "id": "64b71648cb9c",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
+   "url": "http://arxiv.org/abs/2612.09232v1",
+   "date": "2026-12-05T23:02:53Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
   },
   {
    "id": "6e0fd3be32c2",
@@ -145,6 +189,17 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "ba97c9c04f89",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Rigging Verified Rigid Units via Latent Motion-Grounded Kinematics for Single-Image Articulated Object Generation",
+   "url": "http://arxiv.org/abs/2612.08693v1",
+   "date": "2026-12-05T08:39:53Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"articulated object\"",
+   "kind": "research"
   },
   {
    "id": "d73757edfd03",
