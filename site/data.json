@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-09T19:47:03Z",
+ "generated": "2026-12-10T21:43:34Z",
  "sources": {
   "GitHub releases": 18,
   "Federal Register": 2,
   "News RSS": 31,
   "Hacker News": 14,
-  "arXiv": 74
+  "arXiv": 70
  },
  "weekly": {
   "Policy": [
@@ -14,89 +14,89 @@
    1,
    1,
    1,
-   3,
+   2,
    0,
    0,
    0
   ],
   "Release": [
-   0,
+   1,
    1,
    1,
    1,
    5,
    1,
+   1,
    3,
-   3,
-   5
+   6
   ],
   "Funding": [
    1,
    0,
+   1,
+   5,
    2,
    4,
-   3,
-   3,
    0,
    1,
    0
   ],
   "Launch": [
    1,
-   1,
-   1,
    2,
-   4,
-   4,
    1,
    0,
+   5,
+   3,
+   1,
+   1,
    0
   ],
   "Research": [
-   6,
-   15,
-   8,
    7,
-   8,
+   14,
+   9,
+   7,
+   7,
    4,
    6,
-   9,
-   15
+   8,
+   12
   ],
   "Market": [
-   11,
-   11,
-   12,
-   12,
-   17,
    13,
-   1,
-   7,
+   11,
+   10,
+   14,
+   15,
+   15,
+   0,
+   8,
    1
   ]
  },
  "baseline": {
-  "Policy": 1.18,
-  "Release": 2.5,
+  "Policy": 0.97,
+  "Release": 2.38,
   "Funding": 2.37,
   "Launch": 2.3,
-  "Research": 9.0,
+  "Research": 8.38,
   "Market": 13.5
  },
  "now_comparable": {
   "Policy": 0,
-  "Release": 0,
+  "Release": 1,
   "Funding": 1,
   "Launch": 1,
-  "Research": 6,
-  "Market": 11
+  "Research": 7,
+  "Market": 13
  },
  "coverage_weeks": {
   "The Robot Report": 6,
+  "GitHub": 9,
   "TechCrunch Robotics": 8,
   "arXiv": 9,
   "Hacker News": 9,
-  "GitHub": 9,
   "Federal Register": 9
  },
  "deep_sources": [
@@ -123,6 +123,62 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "dedceb5d8914",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "Teradyne Robotics sues China\u2019s Dobot over cobot patents",
+   "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+   "date": "2026-12-10T16:27:27Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "18de5f8828d5",
+   "source": "GitHub",
+   "outlet": "Newton",
+   "title": "Newton v1.9.0",
+   "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+   "date": "2026-12-10T16:17:58Z",
+   "category": "Release",
+   "rule": "GitHub release",
+   "kind": "release",
+   "flag": null
+  },
+  {
+   "id": "bd143497f8ef",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+   "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+   "date": "2026-12-09T23:29:14Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "950960376221",
+   "source": "News",
+   "outlet": "TechCrunch Robotics",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "date": "2026-12-09T21:17:22Z",
+   "category": "Launch",
+   "rule": "launch terms: \"launches\"",
+   "kind": "news"
+  },
+  {
+   "id": "a8cad9fa18d7",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "Inside Neuralink\u2019s brain-controlled robot arm",
+   "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+   "date": "2026-12-09T19:41:35Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
   {
    "id": "91b1768f6f09",
    "source": "News",
@@ -155,6 +211,17 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "c798c4cc3414",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+   "url": "http://arxiv.org/abs/2612.14021v1",
+   "date": "2026-12-08T21:56:12Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
   },
   {
    "id": "cfb265c857ed",
