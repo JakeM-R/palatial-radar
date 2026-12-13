@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T21:22:50Z",
+ "generated": "2026-12-13T20:41:50Z",
  "sources": {
   "GitHub releases": 19,
   "Federal Register": 2,
   "News RSS": 31,
   "Hacker News": 10,
-  "arXiv": 70
+  "arXiv": 69
  },
  "weekly": {
   "Policy": [
@@ -53,23 +53,23 @@
    0
   ],
   "Research": [
+   5,
+   15,
    6,
-   14,
+   6,
+   9,
    7,
-   7,
-   10,
    4,
-   6,
-   8,
-   13
+   10,
+   11
   ],
   "Market": [
-   12,
-   13,
-   10,
    11,
+   14,
+   9,
+   12,
+   14,
    15,
-   17,
    1,
    6,
    5
@@ -80,16 +80,16 @@
   "Release": 2.38,
   "Funding": 2.1,
   "Launch": 2.02,
-  "Research": 8.62,
-  "Market": 14.03
+  "Research": 8.5,
+  "Market": 13.55
  },
  "now_comparable": {
   "Policy": 0,
   "Release": 2,
   "Funding": 2,
   "Launch": 1,
-  "Research": 6,
-  "Market": 12
+  "Research": 5,
+  "Market": 11
  },
  "coverage_weeks": {
   "The Robot Report": 6,
