@@ -1,103 +1,103 @@
 {
- "generated": "2026-12-15T00:02:51Z",
+ "generated": "2026-12-16T01:47:05Z",
  "sources": {
   "GitHub releases": 18,
-  "Federal Register": 2,
-  "News RSS": 31,
-  "Hacker News": 10,
-  "arXiv": 67
+  "Federal Register": 3,
+  "News RSS": 16,
+  "Hacker News": 12,
+  "arXiv": 69
  },
  "weekly": {
   "Policy": [
-   0,
+   1,
    0,
    1,
    1,
    2,
-   1,
-   1,
+   0,
+   3,
    0,
    0
   ],
   "Release": [
-   2,
+   3,
+   0,
    1,
-   0,
-   2,
+   1,
    3,
    3,
-   0,
-   4,
+   1,
+   3,
    5
   ],
   "Funding": [
    1,
    1,
-   1,
-   4,
-   1,
-   4,
    0,
-   1,
-   0
+   4,
+   2,
+   3,
+   3,
+   0,
+   1
   ],
   "Launch": [
    1,
+   1,
+   1,
+   1,
    2,
-   0,
-   1,
+   5,
    4,
-   3,
-   1,
    1,
    0
   ],
   "Research": [
-   6,
-   13,
-   8,
+   5,
+   11,
+   14,
    8,
    9,
    6,
+   4,
    5,
-   7,
-   10
+   12
   ],
   "Market": [
+   10,
+   12,
    11,
+   12,
    13,
-   9,
-   14,
-   13,
+   16,
    14,
    1,
-   3,
-   8
+   7
   ]
  },
  "baseline": {
-  "Policy": 0.97,
-  "Release": 2.25,
-  "Funding": 2.1,
-  "Launch": 2.02,
-  "Research": 8.25,
-  "Market": 13.35
+  "Policy": 1.04,
+  "Release": 2.12,
+  "Funding": 2.17,
+  "Launch": 2.29,
+  "Research": 8.62,
+  "Market": 13.54
  },
  "now_comparable": {
-  "Policy": 0,
-  "Release": 2,
+  "Policy": 1,
+  "Release": 3,
   "Funding": 1,
   "Launch": 1,
-  "Research": 6,
-  "Market": 11
+  "Research": 5,
+  "Market": 10
  },
  "coverage_weeks": {
-  "The Robot Report": 6,
-  "GitHub": 9,
-  "arXiv": 9,
   "TechCrunch Robotics": 9,
-  "Hacker News": 9,
-  "Federal Register": 9
+  "GitHub": 9,
+  "Federal Register": 9,
+  "The Robot Report": 7,
+  "arXiv": 9,
+  "Hacker News": 9
  },
  "deep_sources": [
   "Federal Register",
@@ -124,6 +124,40 @@
  ],
  "items": [
   {
+   "id": "5525b8f1937c",
+   "source": "News",
+   "outlet": "TechCrunch Robotics",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "date": "2026-12-15T20:28:45Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "67bc8e6f7dcd",
+   "source": "GitHub",
+   "outlet": "Genesis",
+   "title": "Genesis v1.6.0",
+   "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.6.0",
+   "date": "2026-12-15T10:07:20Z",
+   "category": "Release",
+   "rule": "GitHub release",
+   "kind": "release",
+   "flag": null
+  },
+  {
+   "id": "b093761d6cf0",
+   "source": "Federal Register",
+   "outlet": "Transportation Department, Federal Railroad Administration",
+   "title": "Notice of Petition for Amendment of Waiver of Compliance",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25484/notice-of-petition-for-amendment-of-waiver-of-compliance",
+   "date": "2026-12-15T00:00:00Z",
+   "category": "Policy",
+   "rule": "Federal Register notice \u00b7 search \"autonomous systems\"",
+   "kind": "policy"
+  },
+  {
    "id": "79551dcde40a",
    "source": "News",
    "outlet": "The Robot Report",
@@ -133,6 +167,39 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "941a13ac33de",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
+   "url": "http://arxiv.org/abs/2612.21930v1",
+   "date": "2026-12-14T10:32:50Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
+   "id": "f428bc58c163",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning",
+   "url": "http://arxiv.org/abs/2612.21448v1",
+   "date": "2026-12-14T04:04:39Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"articulated object\"",
+   "kind": "research"
+  },
+  {
+   "id": "7ed513a15af5",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Agentic Real-to-Sim Mapping for Robot Localisation",
+   "url": "http://arxiv.org/abs/2612.21012v1",
+   "date": "2026-12-13T17:52:49Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"real-to-sim\"",
+   "kind": "research"
   },
   {
    "id": "e7e142fa6c8e",
