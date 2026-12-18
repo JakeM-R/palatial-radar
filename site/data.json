@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T12:10:29Z",
+ "generated": "2026-12-18T11:50:02Z",
  "sources": {
   "GitHub releases": 16,
   "Federal Register": 3,
-  "News RSS": 31,
-  "Hacker News": 9,
-  "arXiv": 71
+  "News RSS": 15,
+  "Hacker News": 12,
+  "arXiv": 69
  },
  "weekly": {
   "Policy": [
@@ -15,85 +15,85 @@
    1,
    1,
    1,
-   3,
+   2,
    0,
    0
   ],
   "Release": [
    4,
-   0,
+   1,
    1,
    1,
    1,
    5,
    1,
-   2,
-   3
+   0,
+   4
   ],
   "Funding": [
-   1,
-   1,
+   0,
+   2,
    0,
    1,
    5,
-   3,
-   3,
+   2,
+   4,
    0,
    1
   ],
   "Launch": [
    0,
-   2,
-   1,
    1,
    2,
-   4,
+   1,
+   0,
+   5,
    3,
    1,
-   0
+   1
   ],
   "Research": [
+   8,
    10,
-   9,
    15,
    8,
    8,
-   7,
-   5,
+   8,
+   4,
    6,
-   9
+   8
   ],
   "Market": [
-   11,
-   13,
-   11,
-   11,
+   9,
+   14,
+   12,
+   9,
+   15,
    14,
    16,
-   14,
    0,
    8
   ]
  },
  "baseline": {
-  "Policy": 1.04,
+  "Policy": 0.88,
   "Release": 1.75,
-  "Funding": 2.17,
+  "Funding": 2.33,
   "Launch": 2.08,
   "Research": 8.38,
-  "Market": 13.67
+  "Market": 13.83
  },
  "now_comparable": {
   "Policy": 1,
   "Release": 4,
-  "Funding": 1,
+  "Funding": 0,
   "Launch": 0,
-  "Research": 10,
-  "Market": 11
+  "Research": 8,
+  "Market": 9
  },
  "coverage_weeks": {
-  "The Robot Report": 7,
   "GitHub": 9,
+  "The Robot Report": 7,
   "arXiv": 9,
   "TechCrunch Robotics": 9,
   "Federal Register": 9,
@@ -123,6 +123,18 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "fbd2c5498bb5",
+   "source": "GitHub",
+   "outlet": "Isaac Sim",
+   "title": "Isaac Sim v6.3.0",
+   "url": "https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0",
+   "date": "2026-12-18T05:40:47Z",
+   "category": "Release",
+   "rule": "GitHub release",
+   "kind": "release",
+   "flag": null
+  },
   {
    "id": "f59190eb1e0a",
    "source": "News",
