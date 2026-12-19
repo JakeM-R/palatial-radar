@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T11:50:02Z",
+ "generated": "2026-12-19T11:17:43Z",
  "sources": {
-  "GitHub releases": 16,
+  "GitHub releases": 17,
   "Federal Register": 3,
-  "News RSS": 15,
-  "Hacker News": 12,
-  "arXiv": 69
+  "News RSS": 30,
+  "Hacker News": 10,
+  "arXiv": 68
  },
  "weekly": {
   "Policy": [
@@ -21,12 +21,12 @@
   ],
   "Release": [
    4,
+   2,
    1,
    1,
    1,
-   1,
-   5,
-   1,
+   4,
+   2,
    0,
    4
   ],
@@ -36,8 +36,8 @@
    0,
    1,
    5,
-   2,
-   4,
+   0,
+   5,
    0,
    1
   ],
@@ -45,43 +45,43 @@
    0,
    1,
    2,
-   1,
    0,
+   1,
    5,
-   3,
+   2,
    1,
    1
   ],
   "Research": [
    8,
-   10,
-   15,
-   8,
-   8,
-   8,
-   4,
+   9,
+   16,
    6,
+   6,
+   11,
+   5,
+   5,
    8
   ],
   "Market": [
-   9,
-   14,
    12,
-   9,
-   15,
    14,
+   13,
+   9,
+   12,
    16,
+   17,
    0,
-   8
+   6
   ]
  },
  "baseline": {
   "Policy": 0.88,
-  "Release": 1.75,
-  "Funding": 2.33,
-  "Launch": 2.08,
-  "Research": 8.38,
-  "Market": 13.83
+  "Release": 1.88,
+  "Funding": 2.17,
+  "Launch": 1.92,
+  "Research": 8.25,
+  "Market": 13.75
  },
  "now_comparable": {
   "Policy": 1,
@@ -89,15 +89,15 @@
   "Funding": 0,
   "Launch": 0,
   "Research": 8,
-  "Market": 9
+  "Market": 12
  },
  "coverage_weeks": {
   "GitHub": 9,
   "The Robot Report": 7,
   "arXiv": 9,
+  "Hacker News": 9,
   "TechCrunch Robotics": 9,
-  "Federal Register": 9,
-  "Hacker News": 9
+  "Federal Register": 9
  },
  "deep_sources": [
   "Federal Register",
@@ -124,6 +124,29 @@
  ],
  "items": [
   {
+   "id": "bc7da8775515",
+   "source": "GitHub",
+   "outlet": "Genesis",
+   "title": "Genesis v1.7.0",
+   "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0",
+   "date": "2026-12-19T01:40:54Z",
+   "category": "Release",
+   "rule": "GitHub release",
+   "kind": "release",
+   "flag": null
+  },
+  {
+   "id": "75f6a1d90d3a",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+   "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+   "date": "2026-12-18T20:44:04Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
    "id": "fbd2c5498bb5",
    "source": "GitHub",
    "outlet": "Isaac Sim",
@@ -134,6 +157,39 @@
    "rule": "GitHub release",
    "kind": "release",
    "flag": null
+  },
+  {
+   "id": "7940deeb437e",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+   "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+   "date": "2026-12-17T19:18:33Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "79179321351b",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "Intel\u2019s VP of robotics on how physical AI can move from demos to deployments",
+   "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+   "date": "2026-12-17T16:27:38Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "5d858d0e4078",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "How to win your first customers in robotics",
+   "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+   "date": "2026-12-17T15:55:53Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
   },
   {
    "id": "f59190eb1e0a",
@@ -190,6 +246,18 @@
    "category": "Research",
    "rule": "arXiv cs.RO title: \"sim-to-real\"",
    "kind": "research"
+  },
+  {
+   "id": "181eac8fe191",
+   "source": "Hacker News",
+   "outlet": "github.com",
+   "title": "Paper Simulation for Robotics",
+   "url": "https://github.com/leanmcp/papersolver",
+   "date": "2026-12-16T01:26:33Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news",
+   "points": 24
   },
   {
    "id": "90c4156d32e4",
