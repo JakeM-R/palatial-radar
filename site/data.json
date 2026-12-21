@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-20T11:26:40Z",
+ "generated": "2026-12-21T13:55:17Z",
  "sources": {
   "GitHub releases": 18,
   "Federal Register": 3,
   "News RSS": 30,
-  "Hacker News": 10,
-  "arXiv": 68
+  "Hacker News": 16,
+  "arXiv": 69
  },
  "weekly": {
   "Policy": [
    1,
    0,
    1,
-   1,
-   1,
-   1,
-   2,
    0,
+   2,
+   1,
+   1,
+   1,
    0
   ],
   "Release": [
    5,
    2,
    1,
-   1,
-   1,
-   4,
+   0,
    2,
+   3,
+   3,
    0,
    4
   ],
@@ -53,26 +53,26 @@
    1
   ],
   "Research": [
-   8,
-   8,
+   7,
+   10,
    15,
+   8,
    6,
-   7,
-   9,
-   7,
+   10,
+   6,
    5,
    9
   ],
   "Market": [
+   14,
    12,
-   13,
-   13,
+   14,
    9,
    12,
+   14,
    15,
-   17,
    1,
-   6
+   5
   ]
  },
  "baseline": {
@@ -80,22 +80,22 @@
   "Release": 1.88,
   "Funding": 2.17,
   "Launch": 1.92,
-  "Research": 8.25,
-  "Market": 13.58
+  "Research": 8.62,
+  "Market": 12.96
  },
  "now_comparable": {
   "Policy": 1,
   "Release": 5,
   "Funding": 0,
   "Launch": 0,
-  "Research": 8,
-  "Market": 12
+  "Research": 7,
+  "Market": 14
  },
  "coverage_weeks": {
+  "Hacker News": 9,
   "GitHub": 9,
   "The Robot Report": 7,
   "arXiv": 9,
-  "Hacker News": 9,
   "TechCrunch Robotics": 9,
   "Federal Register": 9
  },
@@ -123,6 +123,18 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "bd1888c24de1",
+   "source": "Hacker News",
+   "outlet": "cam.ac.uk",
+   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "date": "2026-12-21T12:54:46Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news",
+   "points": 30
+  },
   {
    "id": "6342f6478142",
    "source": "GitHub",
@@ -159,6 +171,17 @@
    "kind": "news"
   },
   {
+   "id": "89b8bf95ec82",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+   "url": "http://arxiv.org/abs/2612.31059v1",
+   "date": "2026-12-18T16:07:50Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-ready\"",
+   "kind": "research"
+  },
+  {
    "id": "fbd2c5498bb5",
    "source": "GitHub",
    "outlet": "Isaac Sim",
@@ -171,6 +194,17 @@
    "flag": null
   },
   {
+   "id": "1c58ae846519",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Memento: Separating the Object from the Moment in Deformable Digital Twins",
+   "url": "http://arxiv.org/abs/2612.29875v1",
+   "date": "2026-12-18T01:59:04Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"digital twin\"",
+   "kind": "research"
+  },
+  {
    "id": "7940deeb437e",
    "source": "News",
    "outlet": "The Robot Report",
@@ -180,6 +214,18 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "41ab887a041c",
+   "source": "Hacker News",
+   "outlet": "mightycamera.com",
+   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+   "url": "https://mightycamera.com/pro",
+   "date": "2026-12-17T17:41:40Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news",
+   "points": 225
   },
   {
    "id": "79179321351b",
@@ -1153,6 +1199,17 @@
    "outlet": "arXiv cs.RO",
    "title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
    "url": "http://arxiv.org/abs/2611.34569v1",
+   "date": "2026-11-25T15:36:13Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
+   "id": "7ee31eb2b9f1",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
+   "url": "http://arxiv.org/abs/2611.34569v2",
    "date": "2026-11-25T15:36:13Z",
    "category": "Research",
    "rule": "arXiv cs.RO title: \"sim-to-real\"",
