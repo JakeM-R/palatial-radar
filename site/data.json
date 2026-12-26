@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T12:54:06Z",
+ "generated": "2026-12-26T12:12:40Z",
  "sources": {
   "GitHub releases": 15,
   "Federal Register": 3,
   "News RSS": 11,
-  "Hacker News": 10,
-  "arXiv": 77
+  "Hacker News": 9,
+  "arXiv": 76
  },
  "weekly": {
   "Policy": [
@@ -20,14 +20,14 @@
    0
   ],
   "Release": [
-   3,
+   2,
    4,
+   2,
    1,
    1,
    1,
-   1,
-   5,
-   1,
+   4,
+   2,
    0
   ],
   "Funding": [
@@ -37,8 +37,8 @@
    0,
    1,
    5,
-   2,
-   4,
+   0,
+   5,
    0
   ],
   "Launch": [
@@ -46,50 +46,50 @@
    0,
    1,
    2,
-   1,
    0,
+   1,
    5,
-   3,
+   2,
    1
   ],
   "Research": [
-   15,
-   9,
+   14,
+   10,
+   10,
+   16,
+   7,
+   6,
    11,
-   15,
-   9,
-   8,
-   8,
    4,
    6
   ],
   "Market": [
-   2,
+   1,
+   13,
    14,
-   14,
-   12,
+   13,
    9,
-   15,
-   14,
-   15,
+   12,
+   16,
+   17,
    0
   ]
  },
  "baseline": {
   "Policy": 0.93,
-  "Release": 1.75,
-  "Funding": 1.95,
-  "Launch": 1.77,
+  "Release": 1.88,
+  "Funding": 1.8,
+  "Launch": 1.62,
   "Research": 8.75,
-  "Market": 13.02
+  "Market": 13.16
  },
  "now_comparable": {
   "Policy": 0,
-  "Release": 3,
+  "Release": 2,
   "Funding": 0,
   "Launch": 0,
-  "Research": 15,
-  "Market": 2
+  "Research": 14,
+  "Market": 1
  },
  "coverage_weeks": {
   "arXiv": 9,
@@ -266,7 +266,7 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news",
-   "points": 367
+   "points": 369
   },
   {
    "id": "b6f5114d127a",
@@ -391,7 +391,7 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news",
-   "points": 232
+   "points": 233
   },
   {
    "id": "79179321351b",
