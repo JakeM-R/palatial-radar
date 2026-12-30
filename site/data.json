@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T14:19:44Z",
+ "generated": "2026-12-30T13:28:52Z",
  "sources": {
   "GitHub releases": 15,
   "Federal Register": 3,
-  "News RSS": 26,
-  "Hacker News": 9,
-  "arXiv": 82
+  "News RSS": 27,
+  "Hacker News": 13,
+  "arXiv": 84
  },
  "weekly": {
   "Policy": [
@@ -15,88 +15,88 @@
    0,
    1,
    1,
-   2,
    1,
-   1
+   1,
+   3
   ],
   "Release": [
-   1,
-   4,
-   3,
-   1,
    0,
-   2,
+   5,
+   3,
+   0,
+   1,
+   1,
    3,
    3,
-   0
+   1
   ],
   "Funding": [
+   1,
    0,
+   1,
+   1,
    0,
-   1,
-   1,
-   1,
    3,
-   2,
    3,
-   0
+   3,
+   3
   ],
   "Launch": [
    0,
    0,
    1,
-   2,
-   0,
    1,
-   3,
-   4,
-   1
+   1,
+   1,
+   2,
+   5,
+   4
   ],
   "Research": [
-   13,
    16,
-   8,
-   11,
-   14,
-   8,
+   13,
    10,
+   10,
+   17,
+   8,
+   9,
    6,
-   5
+   4
   ],
   "Market": [
-   5,
+   4,
+   11,
    13,
    12,
    12,
-   9,
-   14,
+   11,
    12,
-   15,
-   1
+   17,
+   14
   ]
  },
  "baseline": {
-  "Policy": 0.93,
-  "Release": 2.0,
-  "Funding": 1.52,
-  "Launch": 1.62,
-  "Research": 9.75,
-  "Market": 12.29
+  "Policy": 1.0,
+  "Release": 2.12,
+  "Funding": 1.75,
+  "Launch": 1.88,
+  "Research": 9.62,
+  "Market": 12.75
  },
  "now_comparable": {
   "Policy": 0,
-  "Release": 1,
-  "Funding": 0,
+  "Release": 0,
+  "Funding": 1,
   "Launch": 0,
-  "Research": 13,
-  "Market": 5
+  "Research": 16,
+  "Market": 4
  },
  "coverage_weeks": {
-  "The Robot Report": 8,
+  "The Robot Report": 9,
+  "TechCrunch Robotics": 9,
   "arXiv": 9,
   "GitHub": 9,
   "Hacker News": 9,
-  "TechCrunch Robotics": 9,
   "Federal Register": 9
  },
  "deep_sources": [
@@ -124,6 +124,61 @@
  ],
  "items": [
   {
+   "id": "205d43b9d9a7",
+   "source": "News",
+   "outlet": "The Robot Report",
+   "title": "10 robotics funding deals worth more than $1B in 2026",
+   "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+   "date": "2026-12-29T22:19:22Z",
+   "category": "Funding",
+   "rule": "funding / deal terms: \"funding\"",
+   "kind": "news"
+  },
+  {
+   "id": "9228559bb965",
+   "source": "News",
+   "outlet": "TechCrunch Robotics",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "date": "2026-12-29T20:15:00Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
+  {
+   "id": "931f83b49807",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+   "url": "http://arxiv.org/abs/2612.47093v1",
+   "date": "2026-12-29T18:15:25Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"title term\"",
+   "kind": "research"
+  },
+  {
+   "id": "8cdbfb1a38e4",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement",
+   "url": "http://arxiv.org/abs/2612.46234v1",
+   "date": "2026-12-29T08:58:25Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"sim-to-real\"",
+   "kind": "research"
+  },
+  {
+   "id": "7468509ca96c",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Agentic Interactive Real-to-Sim for Robotic Manipulation",
+   "url": "http://arxiv.org/abs/2612.45572v1",
+   "date": "2026-12-28T21:17:47Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"real-to-sim\"",
+   "kind": "research"
+  },
+  {
    "id": "cc057b0b83f2",
    "source": "News",
    "outlet": "The Robot Report",
@@ -133,6 +188,17 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news"
+  },
+  {
+   "id": "4580916e3576",
+   "source": "arXiv",
+   "outlet": "arXiv cs.RO",
+   "title": "Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin",
+   "url": "http://arxiv.org/abs/2612.45470v1",
+   "date": "2026-12-28T19:22:12Z",
+   "category": "Research",
+   "rule": "arXiv cs.RO title: \"digital twin\"",
+   "kind": "research"
   },
   {
    "id": "b4741ea063b1",
@@ -431,7 +497,7 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news",
-   "points": 369
+   "points": 370
   },
   {
    "id": "b6f5114d127a",
@@ -4408,18 +4474,6 @@
    "rule": "launch terms: \"Launch\"",
    "kind": "news",
    "points": 201
-  },
-  {
-   "id": "78b5474b1c1d",
-   "source": "Hacker News",
-   "outlet": "github.com",
-   "title": "Launch HN: Hebbian Robotics (YC S26) \u2013 Build scalable robotics data pipelines",
-   "url": "https://github.com/Hebbian-Robotics/hflow",
-   "date": "2026-08-31T15:02:41Z",
-   "category": "Launch",
-   "rule": "launch terms: \"Launch\"",
-   "kind": "news",
-   "points": 46
   }
  ]
 }
