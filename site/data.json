@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T14:17:13Z",
+ "generated": "2027-01-02T12:51:40Z",
  "sources": {
   "GitHub releases": 16,
   "Federal Register": 3,
-  "News RSS": 27,
+  "News RSS": 28,
   "Hacker News": 12,
-  "arXiv": 85
+  "arXiv": 84
  },
  "weekly": {
   "Policy": [
@@ -21,14 +21,14 @@
   ],
   "Release": [
    1,
-   3,
-   3,
+   2,
+   4,
    2,
    1,
    1,
    1,
-   5,
-   1
+   4,
+   2
   ],
   "Funding": [
    1,
@@ -38,7 +38,7 @@
    0,
    1,
    5,
-   1,
+   0,
    5
   ],
   "Launch": [
@@ -47,56 +47,56 @@
    0,
    1,
    2,
-   1,
    0,
+   1,
    5,
-   3
+   2
   ],
   "Research": [
-   13,
-   18,
-   9,
    11,
-   15,
-   8,
-   9,
-   8,
+   19,
+   10,
+   10,
+   16,
+   7,
+   6,
+   11,
    4
   ],
   "Market": [
-   5,
    6,
-   14,
-   14,
-   11,
-   9,
+   5,
    13,
+   14,
+   13,
+   8,
+   12,
    16,
-   15
+   16
   ]
  },
  "baseline": {
   "Policy": 0.88,
   "Release": 2.12,
-  "Funding": 1.75,
-  "Launch": 1.5,
-  "Research": 10.25,
-  "Market": 12.25
+  "Funding": 1.62,
+  "Launch": 1.38,
+  "Research": 10.38,
+  "Market": 12.12
  },
  "now_comparable": {
   "Policy": 0,
   "Release": 1,
   "Funding": 1,
   "Launch": 1,
-  "Research": 13,
-  "Market": 5
+  "Research": 11,
+  "Market": 6
  },
  "coverage_weeks": {
+  "TechCrunch Robotics": 9,
   "GitHub": 9,
   "The Robot Report": 9,
   "arXiv": 9,
   "Hacker News": 9,
-  "TechCrunch Robotics": 9,
   "Federal Register": 9
  },
  "deep_sources": [
@@ -123,6 +123,17 @@
   "autonomous systems"
  ],
  "items": [
+  {
+   "id": "5090f6b18d17",
+   "source": "News",
+   "outlet": "TechCrunch Robotics",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "date": "2027-01-01T17:00:00Z",
+   "category": "Market",
+   "rule": "robotics terms, no funding/policy/launch match",
+   "kind": "news"
+  },
   {
    "id": "0b0acfc63a88",
    "source": "GitHub",
@@ -178,7 +189,7 @@
    "category": "Market",
    "rule": "robotics terms, no funding/policy/launch match",
    "kind": "news",
-   "points": 105
+   "points": 106
   },
   {
    "id": "c48a4cee73a8",
@@ -4494,18 +4505,6 @@
    "rule": "GitHub release \u00b7 notes flag breaking changes",
    "kind": "release",
    "flag": "breaking"
-  },
-  {
-   "id": "b84d78c1d5b8",
-   "source": "Hacker News",
-   "outlet": "theverge.com",
-   "title": "GoPro acquired, getting into 'defense, government, robotics and aerospace'",
-   "url": "https://www.theverge.com/news/987494/gopro-starman-holding-merger-aquisition",
-   "date": "2026-09-03T18:29:35Z",
-   "category": "Funding",
-   "rule": "funding / deal terms: \"acquired\"",
-   "kind": "news",
-   "points": 37
   }
  ]
 }
